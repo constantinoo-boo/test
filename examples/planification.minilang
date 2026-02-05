@@ -1,0 +1,17 @@
+fn score(tache, urgence) {
+  if (urgence > 7) {
+    return tache + " 🔥";
+  }
+  return tache + " ✅";
+}
+
+let tache = "Finir le prototype";
+print(score(tache, 9));
+
+let total = 0;
+let i = 0;
+while (i < 5) {
+  total = total + i;
+  i = i + 1;
+}
+print("Somme = " + total);
